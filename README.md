@@ -45,9 +45,11 @@ Tree ensembles (XGBoost and Random Forest) took the top four spots overall, with
 
 ## Visual Comparisons
 
-![Accuracy Heatmap]results/accuracy_heatmap.png
+### Accuracy Heatmap
+![Accuracy Heatmap](results/accuracy_heatmap.png)
 
-![F1-Score Comparison]results/f1_comparison.png
+### F1-Score Comparison
+![F1-Score Comparison](results/f1_comparison.png)
 
 ## How to Run
 
