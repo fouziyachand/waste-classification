@@ -1,0 +1,16 @@
+Backbone,Classifier,Model,Accuracy,Precision,Recall,F1_Score,Train_Time_s,Infer_Time_s
+densenet121,XGBoost,densenet121 -> XGBoost,92.32,98.46,85.97,91.79,26.56,0.0
+mobilenetv2,XGBoost,mobilenetv2 -> XGBoost,91.7,98.64,84.53,91.04,32.45,0.01
+densenet121,RandomForest,densenet121 -> RandomForest,91.56,97.63,85.16,90.97,20.45,0.07
+mobilenetv2,RandomForest,mobilenetv2 -> RandomForest,91.38,97.92,84.53,90.73,20.37,0.26
+mobilenetv2,KNN,mobilenetv2 -> KNN,90.98,97.1,84.44,90.33,0.7,1.46
+mobilenetv2,SVM,mobilenetv2 -> SVM,90.13,97.55,82.28,89.27,10.52,0.02
+resnet18,XGBoost,resnet18 -> XGBoost,89.95,97.03,82.37,89.11,14.51,0.0
+mobilenetv2,LogisticRegression,mobilenetv2 -> LogisticRegression,89.77,97.73,81.38,88.81,1.92,0.03
+densenet121,SVM,densenet121 -> SVM,89.45,97.51,80.94,88.45,3.68,0.02
+densenet121,LogisticRegression,densenet121 -> LogisticRegression,89.27,97.29,80.76,88.26,1.88,0.02
+resnet18,SVM,resnet18 -> SVM,88.91,95.1,82.01,88.07,1.57,0.01
+densenet121,KNN,densenet121 -> KNN,88.64,97.88,78.96,87.41,0.26,0.87
+resnet18,RandomForest,resnet18 -> RandomForest,88.6,96.23,80.31,87.55,10.19,0.05
+resnet18,LogisticRegression,resnet18 -> LogisticRegression,88.29,95.31,80.49,87.27,0.66,0.0
+resnet18,KNN,resnet18 -> KNN,86.54,96.77,75.54,84.85,0.11,0.39
